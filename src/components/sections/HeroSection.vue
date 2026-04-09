@@ -5,7 +5,6 @@
       <h1 class="hero__name text-chinese">{{ t('hero.name') }}</h1>
       <p class="hero__tagline text-serif">{{ t('hero.tagline') }}</p>
       <p class="hero__subtitle">{{ t('hero.subtitle') }}</p>
-      <UniBadge />
     </div>
     <a href="#about" class="hero__scroll" :aria-label="t('hero.scroll')">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -17,7 +16,6 @@
 
 <script setup>
 import { useI18n } from '@/composables/useI18n'
-import UniBadge from '@/components/shared/UniBadge.vue'
 
 const { t } = useI18n()
 </script>

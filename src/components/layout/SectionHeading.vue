@@ -60,9 +60,9 @@ const sectionKeywords = {
     fr: ['Traduction', 'Concours de langues', 'Honneurs', 'Bourses'],
   },
   contact: {
-    zh: ['邮件', '微信'],
-    en: ['Email', 'WeChat'],
-    fr: ['E-mail', 'WeChat'],
+    zh: ['邮件', '公众号'],
+    en: ['Email', 'Official Account'],
+    fr: ['E-mail', 'Compte officiel'],
   },
 }
 
